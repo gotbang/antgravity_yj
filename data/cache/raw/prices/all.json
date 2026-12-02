@@ -1,46 +1,46 @@
 {
   "key": "raw:prices:all",
-  "updatedAt": "2026-12-01T12:01:09.786Z",
-  "expiresAt": "2026-12-01T12:06:09.786Z",
+  "updatedAt": "2026-12-02T11:01:39.366Z",
+  "expiresAt": "2026-12-02T11:06:39.366Z",
   "data": {
     "005930": {
       "stockCode": "005930",
-      "currentPrice": 193200,
-      "change": 3800,
-      "changeRate": 2.01,
-      "asOfDate": "20261201",
+      "currentPrice": 195500,
+      "change": 24800,
+      "changeRate": 14.53,
+      "asOfDate": "20261202",
       "sourceLabel": "Yahoo Finance 개인용 시세"
     },
     "000660": {
       "stockCode": "000660",
-      "currentPrice": 1260000,
-      "change": 102000,
-      "changeRate": 8.81,
-      "asOfDate": "20261201",
+      "currentPrice": 1291000,
+      "change": 261000,
+      "changeRate": 25.34,
+      "asOfDate": "20261202",
       "sourceLabel": "Yahoo Finance 개인용 시세"
     },
     "005380": {
       "stockCode": "005380",
-      "currentPrice": 280000,
-      "change": 5000,
-      "changeRate": 1.82,
-      "asOfDate": "20261201",
+      "currentPrice": 273500,
+      "change": 4000,
+      "changeRate": 1.48,
+      "asOfDate": "20261202",
       "sourceLabel": "Yahoo Finance 개인용 시세"
     },
     "035420": {
       "stockCode": "035420",
-      "currentPrice": 164600,
-      "change": 8500,
-      "changeRate": 5.45,
-      "asOfDate": "20261201",
+      "currentPrice": 166200,
+      "change": 7200,
+      "changeRate": 4.53,
+      "asOfDate": "20261202",
       "sourceLabel": "Yahoo Finance 개인용 시세"
     },
     "035720": {
       "stockCode": "035720",
-      "currentPrice": 31000,
-      "change": 650,
-      "changeRate": 2.14,
-      "asOfDate": "20261201",
+      "currentPrice": 31350,
+      "change": 350,
+      "changeRate": 1.13,
+      "asOfDate": "20261202",
       "sourceLabel": "Yahoo Finance 개인용 시세"
     }
   }
