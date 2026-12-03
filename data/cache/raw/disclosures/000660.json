@@ -1,8 +1,30 @@
 {
   "key": "raw:disclosures:000660",
-  "updatedAt": "2026-12-02T11:01:39.910Z",
-  "expiresAt": "2026-12-02T13:01:39.910Z",
+  "updatedAt": "2026-12-03T13:38:17.326Z",
+  "expiresAt": "2026-12-03T15:38:17.326Z",
   "data": [
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_no": "20261203000407",
+      "flr_nm": "정인철",
+      "rcept_dt": "20261203",
+      "rm": ""
+    },
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_no": "20261203000402",
+      "flr_nm": "김주선",
+      "rcept_dt": "20261203",
+      "rm": ""
+    },
     {
       "corp_code": "00164779",
       "corp_name": "SK하이닉스",
@@ -67,28 +89,6 @@
       "rcept_no": "20261125800766",
       "flr_nm": "SK하이닉스",
       "rcept_dt": "20261125",
-      "rm": "유"
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_no": "20261123000192",
-      "flr_nm": "윤풍영",
-      "rcept_dt": "20261123",
-      "rm": ""
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "[기재정정]타법인주식및출자증권취득결정              ",
-      "rcept_no": "20261120800721",
-      "flr_nm": "SK하이닉스",
-      "rcept_dt": "20261120",
       "rm": "유"
     }
   ]
