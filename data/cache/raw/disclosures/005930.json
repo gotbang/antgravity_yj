@@ -1,8 +1,19 @@
 {
   "key": "raw:disclosures:005930",
-  "updatedAt": "2026-12-04T08:25:58.254Z",
-  "expiresAt": "2026-12-04T10:25:58.254Z",
+  "updatedAt": "2026-12-04T17:12:45.453Z",
+  "expiresAt": "2026-12-04T19:12:45.453Z",
   "data": [
+    {
+      "corp_code": "00126380",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "corp_cls": "Y",
+      "report_nm": "주식등의대량보유상황보고서(일반)",
+      "rcept_no": "20261204000637",
+      "flr_nm": "삼성물산",
+      "rcept_dt": "20261204",
+      "rm": ""
+    },
     {
       "corp_code": "00126380",
       "corp_name": "삼성전자",
@@ -77,17 +88,6 @@
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
       "rcept_no": "20261202000059",
       "flr_nm": "김태섭",
-      "rcept_dt": "20261202",
-      "rm": ""
-    },
-    {
-      "corp_code": "00126380",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "corp_cls": "Y",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_no": "20261202000050",
-      "flr_nm": "황이태",
       "rcept_dt": "20261202",
       "rm": ""
     }
