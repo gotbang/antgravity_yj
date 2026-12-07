@@ -1,11 +1,11 @@
 {
   "key": "view:market-summary",
-  "updatedAt": "2026-12-07T02:43:47.559Z",
-  "expiresAt": "2026-12-07T03:13:47.559Z",
+  "updatedAt": "2026-12-07T12:22:52.800Z",
+  "expiresAt": "2026-12-07T12:52:52.800Z",
   "data": {
     "moodTitle": "회복 기대",
     "moodDescription": "공시와 재무 흐름을 보면 전체적으로는 버틸 힘이 있는 구간이야.",
-    "fearGreedIndex": 51,
+    "fearGreedIndex": 53,
     "fearGreedLabel": "완만한 탐욕",
     "marketWarning": "공시 흐름은 비교적 안정적이지만 종목별 편차가 커서 개별 종목 확인이 중요해.",
     "strategies": [
@@ -15,13 +15,29 @@
     ],
     "marketDirectionLabel": "약상승 예상",
     "marketDirectionSummary": "공시와 재무 흐름을 함께 보면 완만한 회복 가능성이 있어 보여.",
-    "marketUpProbability": 57,
-    "marketDownProbability": 43,
+    "marketUpProbability": 59,
+    "marketDownProbability": 41,
     "marketVolatilityRange": "±4.5%",
-    "marketRiskScore": 49,
+    "marketRiskScore": 47,
     "confidenceRecentAccuracy": "61.0%",
     "confidenceOverallAccuracy": "66.0%",
     "marketHistory": [
+      {
+        "date": "2026.12.07",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446",
+        "tone": "neutral",
+        "success": true,
+        "statusLabel": "중립"
+      },
+      {
+        "date": "2026.12.07",
+        "title": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
+        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533",
+        "tone": "neutral",
+        "success": true,
+        "statusLabel": "중립"
+      },
       {
         "date": "2026.12.07",
         "title": "조회공시요구(풍문또는보도)              ",
@@ -45,31 +61,15 @@
         "tone": "neutral",
         "success": true,
         "statusLabel": "중립"
-      },
-      {
-        "date": "2026.12.03",
-        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000318",
-        "tone": "neutral",
-        "success": true,
-        "statusLabel": "중립"
-      },
-      {
-        "date": "2026.12.03",
-        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000080",
-        "tone": "neutral",
-        "success": true,
-        "statusLabel": "중립"
       }
     ],
-    "positiveNewsRatio": 67,
-    "negativeNewsRatio": 33,
+    "positiveNewsRatio": 100,
+    "negativeNewsRatio": 0,
     "keywords": [
-      "조회공시요구(풍문또는보도)",
-      "주식등의대량보유상황보고서(일반)",
       "임원ㆍ주요주주특정증권등소유상황보고서",
-      "조회공시요구(풍문또는보도)에대한답변(부인)"
+      "조회공시요구(풍문또는보도)에대한답변(미확정)",
+      "조회공시요구(풍문또는보도)",
+      "주식등의대량보유상황보고서(일반)"
     ],
     "investorFlowSummary": "재무 안정 종목 중심으로 선별 매수 관점이 가능해.",
     "institutionsSummary": "양호한 공시 흐름이 이어지는 종목이 더 많아.",
@@ -81,15 +81,15 @@
         "companyName": "삼성전자(주)",
         "sector": "반도체",
         "latestDisclosureDate": "2026.12.07",
-        "latestDisclosureTitle": "조회공시요구(풍문또는보도)              ",
+        "latestDisclosureTitle": "임원ㆍ주요주주특정증권등소유상황보고서",
         "disclosureCount": 8,
         "revenueSummary": "매출액 333조 6,059억",
         "operatingIncomeSummary": "영업이익 43조 6,010억",
         "debtRatioSummary": "부채비율 30%",
         "hasPriceData": true,
-        "currentPriceLabel": "188,300원",
-        "priceChangeLabel": "-3,400원",
-        "priceChangeRateLabel": "-1.77%",
+        "currentPriceLabel": "185,500원",
+        "priceChangeLabel": "-6,200원",
+        "priceChangeRateLabel": "-3.23%",
         "priceAsOfLabel": "2026.12.07 기준",
         "priceSourceLabel": "Yahoo Finance 개인용 시세",
         "trend": "up",
@@ -98,15 +98,31 @@
         "upProbability": 62,
         "downProbability": 38,
         "volatilityRange": "±4.1%",
-        "rangeNote": "188,300원 · 전일 대비 -3,400원 (-1.77%)",
+        "rangeNote": "185,500원 · 전일 대비 -6,200원 (-3.23%)",
         "riskScore": 42,
         "riskStatusLabel": "안정 구간",
         "riskComment": "완만한 비중 확대 가능",
         "strategy": "분할 매수 관점 유지",
         "confidenceLabel": "최근 공시 8건 분석",
         "accuracyRate": "58.0%",
-        "recentNote": "최근 공시: 조회공시요구(풍문또는보도)              ",
+        "recentNote": "최근 공시: 임원ㆍ주요주주특정증권등소유상황보고서",
         "history": [
+          {
+            "date": "2026.12.07",
+            "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000446",
+            "tone": "neutral",
+            "success": true,
+            "statusLabel": "중립"
+          },
+          {
+            "date": "2026.12.07",
+            "title": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
+            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207800533",
+            "tone": "neutral",
+            "success": true,
+            "statusLabel": "중립"
+          },
           {
             "date": "2026.12.07",
             "title": "조회공시요구(풍문또는보도)              ",
@@ -130,35 +146,19 @@
             "tone": "neutral",
             "success": true,
             "statusLabel": "중립"
-          },
-          {
-            "date": "2026.12.03",
-            "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000318",
-            "tone": "neutral",
-            "success": true,
-            "statusLabel": "중립"
-          },
-          {
-            "date": "2026.12.03",
-            "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000080",
-            "tone": "neutral",
-            "success": true,
-            "statusLabel": "중립"
           }
         ],
         "tradeMemos": [
           {
             "symbol": "삼성전자",
             "action": "매수",
-            "note": "조회공시요구(풍문또는보도)              ",
+            "note": "임원ㆍ주요주주특정증권등소유상황보고서",
             "profit": "+ 공시 우호"
           },
           {
             "symbol": "삼성전자",
             "action": "매수",
-            "note": "주식등의대량보유상황보고서(일반)",
+            "note": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
             "profit": "+ 공시 우호"
           }
         ],
@@ -232,9 +232,9 @@
         "operatingIncomeSummary": "영업이익 47조 2,063억",
         "debtRatioSummary": "부채비율 46%",
         "hasPriceData": true,
-        "currentPriceLabel": "1,243,000원",
-        "priceChangeLabel": "+6,000원",
-        "priceChangeRateLabel": "+0.49%",
+        "currentPriceLabel": "1,234,000원",
+        "priceChangeLabel": "-3,000원",
+        "priceChangeRateLabel": "-0.24%",
         "priceAsOfLabel": "2026.12.07 기준",
         "priceSourceLabel": "Yahoo Finance 개인용 시세",
         "trend": "up",
@@ -243,7 +243,7 @@
         "upProbability": 62,
         "downProbability": 38,
         "volatilityRange": "±4.1%",
-        "rangeNote": "1,243,000원 · 전일 대비 +6,000원 (+0.49%)",
+        "rangeNote": "1,234,000원 · 전일 대비 -3,000원 (-0.24%)",
         "riskScore": 42,
         "riskStatusLabel": "안정 구간",
         "riskComment": "완만한 비중 확대 가능",
@@ -377,9 +377,9 @@
         "operatingIncomeSummary": "영업이익 11조 4,678억",
         "debtRatioSummary": "부채비율 189%",
         "hasPriceData": true,
-        "currentPriceLabel": "271,000원",
-        "priceChangeLabel": "-11,000원",
-        "priceChangeRateLabel": "-3.90%",
+        "currentPriceLabel": "268,000원",
+        "priceChangeLabel": "-14,000원",
+        "priceChangeRateLabel": "-4.96%",
         "priceAsOfLabel": "2026.12.07 기준",
         "priceSourceLabel": "Yahoo Finance 개인용 시세",
         "trend": "up",
@@ -388,7 +388,7 @@
         "upProbability": 57,
         "downProbability": 43,
         "volatilityRange": "±4.4%",
-        "rangeNote": "271,000원 · 전일 대비 -11,000원 (-3.90%)",
+        "rangeNote": "268,000원 · 전일 대비 -14,000원 (-4.96%)",
         "riskScore": 50,
         "riskStatusLabel": "안정 구간",
         "riskComment": "완만한 비중 확대 가능",
@@ -522,9 +522,9 @@
         "operatingIncomeSummary": "영업이익 2조 2,081억",
         "debtRatioSummary": "부채비율 142%",
         "hasPriceData": true,
-        "currentPriceLabel": "163,400원",
-        "priceChangeLabel": "-800원",
-        "priceChangeRateLabel": "-0.49%",
+        "currentPriceLabel": "161,300원",
+        "priceChangeLabel": "-2,900원",
+        "priceChangeRateLabel": "-1.77%",
         "priceAsOfLabel": "2026.12.07 기준",
         "priceSourceLabel": "Yahoo Finance 개인용 시세",
         "trend": "up",
@@ -533,7 +533,7 @@
         "upProbability": 58,
         "downProbability": 42,
         "volatilityRange": "±4.3%",
-        "rangeNote": "163,400원 · 전일 대비 -800원 (-0.49%)",
+        "rangeNote": "161,300원 · 전일 대비 -2,900원 (-1.77%)",
         "riskScore": 47,
         "riskStatusLabel": "안정 구간",
         "riskComment": "완만한 비중 확대 가능",
@@ -660,100 +660,100 @@
         "corpCode": "00258801",
         "companyName": "(주)카카오",
         "sector": "플랫폼",
-        "latestDisclosureDate": "2026.11.30",
-        "latestDisclosureTitle": "특수관계인과의내부거래",
+        "latestDisclosureDate": "2026.12.07",
+        "latestDisclosureTitle": "임원ㆍ주요주주특정증권등소유상황보고서",
         "disclosureCount": 8,
         "revenueSummary": "매출액 8조 991억",
         "operatingIncomeSummary": "영업이익 7,320억",
         "debtRatioSummary": "부채비율 182%",
         "hasPriceData": true,
-        "currentPriceLabel": "31,150원",
-        "priceChangeLabel": "-350원",
-        "priceChangeRateLabel": "-1.11%",
+        "currentPriceLabel": "30,850원",
+        "priceChangeLabel": "-650원",
+        "priceChangeRateLabel": "-2.06%",
         "priceAsOfLabel": "2026.12.07 기준",
         "priceSourceLabel": "Yahoo Finance 개인용 시세",
         "trend": "neutral",
-        "statusLabel": "중립",
-        "forecastLabel": "중립 예상",
-        "upProbability": 48,
-        "downProbability": 52,
-        "volatilityRange": "±5.0%",
-        "rangeNote": "31,150원 · 전일 대비 -350원 (-1.11%)",
-        "riskScore": 65,
-        "riskStatusLabel": "경계 구간",
-        "riskComment": "관망 우선",
-        "strategy": "관망 우선",
+        "statusLabel": "약상승 우위",
+        "forecastLabel": "상승 예상",
+        "upProbability": 54,
+        "downProbability": 46,
+        "volatilityRange": "±4.5%",
+        "rangeNote": "30,850원 · 전일 대비 -650원 (-2.06%)",
+        "riskScore": 52,
+        "riskStatusLabel": "안정 구간",
+        "riskComment": "완만한 비중 확대 가능",
+        "strategy": "보유 관점 유지",
         "confidenceLabel": "최근 공시 8건 분석",
-        "accuracyRate": "57.0%",
-        "recentNote": "최근 공시: 특수관계인과의내부거래",
+        "accuracyRate": "58.0%",
+        "recentNote": "최근 공시: 임원ㆍ주요주주특정증권등소유상황보고서",
         "history": [
           {
-            "date": "2026.11.30",
-            "title": "특수관계인과의내부거래",
-            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001555",
+            "date": "2026.12.07",
+            "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000302",
             "tone": "neutral",
             "success": true,
             "statusLabel": "중립"
           },
           {
-            "date": "2026.11.30",
-            "title": "주식소각결정              ",
-            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800662",
+            "date": "2026.12.07",
+            "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000300",
             "tone": "neutral",
             "success": true,
             "statusLabel": "중립"
           },
           {
-            "date": "2026.11.30",
-            "title": "주요사항보고서(자기주식처분결정)",
-            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001358",
+            "date": "2026.12.07",
+            "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000292",
             "tone": "neutral",
             "success": true,
             "statusLabel": "중립"
           },
           {
-            "date": "2026.11.27",
-            "title": "[기재정정]주식소각결정              ",
-            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800597",
-            "tone": "negative",
-            "success": false,
-            "statusLabel": "주의"
+            "date": "2026.12.07",
+            "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000289",
+            "tone": "neutral",
+            "success": true,
+            "statusLabel": "중립"
           },
           {
-            "date": "2026.11.27",
-            "title": "자기주식취득결과보고서",
-            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001321",
-            "tone": "positive",
+            "date": "2026.12.07",
+            "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000284",
+            "tone": "neutral",
             "success": true,
-            "statusLabel": "긍정"
+            "statusLabel": "중립"
           }
         ],
         "tradeMemos": [
           {
             "symbol": "카카오",
             "action": "매수",
-            "note": "특수관계인과의내부거래",
+            "note": "임원ㆍ주요주주특정증권등소유상황보고서",
             "profit": "+ 공시 우호"
           },
           {
             "symbol": "카카오",
             "action": "매수",
-            "note": "주식소각결정              ",
+            "note": "임원ㆍ주요주주특정증권등소유상황보고서",
             "profit": "+ 공시 우호"
           }
         ],
         "reasoning": [
           {
             "title": "변동성 상태",
-            "description": "최근 공시 8건을 기준으로 변동 범위를 ±5.0%로 해석하고 있어."
+            "description": "최근 공시 8건을 기준으로 변동 범위를 ±4.5%로 해석하고 있어."
           },
           {
             "title": "추세 강도",
-            "description": "1건의 우호 신호와 2건의 경계 신호를 함께 보고 있어."
+            "description": "0건의 우호 신호와 0건의 경계 신호를 함께 보고 있어."
           },
           {
             "title": "과거 유사 패턴 성공률",
-            "description": "현재 점수 기준 예상 적중률은 56% 수준으로 보고 있어."
+            "description": "현재 점수 기준 예상 적중률은 62% 수준으로 보고 있어."
           }
         ],
         "strategyGuide": [
@@ -786,21 +786,21 @@
         "technicalIndicators": [
           {
             "label": "최근 공시 톤",
-            "value": "중립",
+            "value": "약상승 우위",
             "description": "공시 감정 해석"
           },
           {
             "label": "리스크 점수",
-            "value": "65",
+            "value": "52",
             "description": "100점 기준"
           }
         ],
-        "backtestReturn": "41.0%",
+        "backtestReturn": "49.0%",
         "backtestDescription": "최근 공시 신호를 단순 추적했을 때의 참고 수익률이야.",
         "backtestWarning": "공시 기반 참고치일 뿐 실제 수익률을 보장하지 않아."
       }
     ],
-    "generatedAt": "2026-12-07T02:43:47.559Z",
+    "generatedAt": "2026-12-07T12:22:52.800Z",
     "sourceLabel": "OpenDART 기반 재무/공시 해석 + Yahoo Finance 개인용 시세"
   }
 }
