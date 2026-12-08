@@ -1,8 +1,19 @@
 {
   "key": "raw:disclosures:000660",
-  "updatedAt": "2026-12-08T02:24:01.138Z",
-  "expiresAt": "2026-12-08T04:24:01.138Z",
+  "updatedAt": "2026-12-08T13:29:38.289Z",
+  "expiresAt": "2026-12-08T15:29:38.289Z",
   "data": [
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "조회공시요구(풍문또는보도)에대한답변(부인)              ",
+      "rcept_no": "20261208800566",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "20261208",
+      "rm": "유"
+    },
     {
       "corp_code": "00164779",
       "corp_name": "SK하이닉스",
@@ -79,17 +90,6 @@
       "flr_nm": "SK하이닉스",
       "rcept_dt": "20261127",
       "rm": "공"
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "기업가치제고계획(자율공시)              ",
-      "rcept_no": "20261125800766",
-      "flr_nm": "SK하이닉스",
-      "rcept_dt": "20261125",
-      "rm": "유"
     }
   ]
 }
