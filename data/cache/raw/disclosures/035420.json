@@ -1,8 +1,19 @@
 {
   "key": "raw:disclosures:035420",
-  "updatedAt": "2026-12-09T00:14:22.814Z",
-  "expiresAt": "2026-12-09T02:14:22.814Z",
+  "updatedAt": "2026-12-09T11:46:41.409Z",
+  "expiresAt": "2026-12-09T13:46:41.409Z",
   "data": [
+    {
+      "corp_code": "00266961",
+      "corp_name": "NAVER",
+      "stock_code": "035420",
+      "corp_cls": "Y",
+      "report_nm": "공정거래자율준수프로그램운영현황(안내공시)              ",
+      "rcept_no": "20261209800458",
+      "flr_nm": "NAVER",
+      "rcept_dt": "20261209",
+      "rm": "유"
+    },
     {
       "corp_code": "00266961",
       "corp_name": "NAVER",
@@ -77,17 +88,6 @@
       "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
       "rcept_no": "20261113001011",
       "flr_nm": "김소연",
-      "rcept_dt": "20261113",
-      "rm": ""
-    },
-    {
-      "corp_code": "00266961",
-      "corp_name": "NAVER",
-      "stock_code": "035420",
-      "corp_cls": "Y",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_no": "20261113000976",
-      "flr_nm": "나군호",
       "rcept_dt": "20261113",
       "rm": ""
     }

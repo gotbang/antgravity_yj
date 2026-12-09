@@ -1,8 +1,30 @@
 {
   "key": "raw:disclosures:000660",
-  "updatedAt": "2026-12-09T00:14:22.613Z",
-  "expiresAt": "2026-12-09T02:14:22.613Z",
+  "updatedAt": "2026-12-09T11:46:41.388Z",
+  "expiresAt": "2026-12-09T13:46:41.388Z",
   "data": [
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_no": "20261209000475",
+      "flr_nm": "이상락",
+      "rcept_dt": "20261209",
+      "rm": ""
+    },
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_no": "20261209000448",
+      "flr_nm": "이상락",
+      "rcept_dt": "20261209",
+      "rm": "정"
+    },
     {
       "corp_code": "00164779",
       "corp_name": "SK하이닉스",
@@ -68,28 +90,6 @@
       "flr_nm": "SK하이닉스",
       "rcept_dt": "20261127",
       "rm": "유"
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "특수관계인에대한증여",
-      "rcept_no": "20261127000377",
-      "flr_nm": "SK하이닉스",
-      "rcept_dt": "20261127",
-      "rm": "공"
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "rcept_no": "20261127000257",
-      "flr_nm": "SK하이닉스",
-      "rcept_dt": "20261127",
-      "rm": "공"
     }
   ]
 }
