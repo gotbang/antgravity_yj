@@ -1,7 +1,7 @@
 {
   "key": "view:market-summary",
-  "updatedAt": "2026-12-10T01:58:21.720Z",
-  "expiresAt": "2026-12-10T02:28:21.720Z",
+  "updatedAt": "2026-12-10T16:22:40.919Z",
+  "expiresAt": "2026-12-10T16:52:40.919Z",
   "data": {
     "moodTitle": "관망 유지",
     "moodDescription": "공시와 재무 흐름을 보면 전체적으로는 버틸 힘이 있는 구간이야.",
@@ -87,9 +87,9 @@
         "operatingIncomeSummary": "영업이익 43조 6,010억",
         "debtRatioSummary": "부채비율 30%",
         "hasPriceData": true,
-        "currentPriceLabel": "186,000원",
-        "priceChangeLabel": "-15,000원",
-        "priceChangeRateLabel": "-7.46%",
+        "currentPriceLabel": "186,900원",
+        "priceChangeLabel": "-14,100원",
+        "priceChangeRateLabel": "-7.01%",
         "priceAsOfLabel": "2026.12.10 기준",
         "priceSourceLabel": "Yahoo Finance 개인용 시세",
         "trend": "up",
@@ -98,7 +98,7 @@
         "upProbability": 65,
         "downProbability": 35,
         "volatilityRange": "±4.2%",
-        "rangeNote": "186,000원 · 전일 대비 -15,000원 (-7.46%)",
+        "rangeNote": "186,900원 · 전일 대비 -14,100원 (-7.01%)",
         "riskScore": 44,
         "riskStatusLabel": "안정 구간",
         "riskComment": "완만한 비중 확대 가능",
@@ -225,8 +225,8 @@
         "corpCode": "00164779",
         "companyName": "에스케이하이닉스(주)",
         "sector": "반도체",
-        "latestDisclosureDate": "2026.12.09",
-        "latestDisclosureTitle": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
+        "latestDisclosureDate": "2026.12.10",
+        "latestDisclosureTitle": "주요사항보고서(자기주식처분결정)",
         "disclosureCount": 8,
         "revenueSummary": "매출액 97조 1,466억",
         "operatingIncomeSummary": "영업이익 47조 2,063억",
@@ -250,8 +250,16 @@
         "strategy": "분할 매수 관점 유지",
         "confidenceLabel": "최근 공시 8건 분석",
         "accuracyRate": "56.0%",
-        "recentNote": "최근 공시: [기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
+        "recentNote": "최근 공시: 주요사항보고서(자기주식처분결정)",
         "history": [
+          {
+            "date": "2026.12.10",
+            "title": "주요사항보고서(자기주식처분결정)",
+            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000762",
+            "tone": "neutral",
+            "success": true,
+            "statusLabel": "중립"
+          },
           {
             "date": "2026.12.09",
             "title": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
@@ -283,28 +291,20 @@
             "tone": "neutral",
             "success": true,
             "statusLabel": "중립"
-          },
-          {
-            "date": "2026.12.03",
-            "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000402",
-            "tone": "neutral",
-            "success": true,
-            "statusLabel": "중립"
           }
         ],
         "tradeMemos": [
           {
             "symbol": "SK하이닉스",
-            "action": "매도",
-            "note": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
-            "profit": "- 공시 주의"
+            "action": "매수",
+            "note": "주요사항보고서(자기주식처분결정)",
+            "profit": "+ 공시 우호"
           },
           {
             "symbol": "SK하이닉스",
-            "action": "매수",
-            "note": "임원ㆍ주요주주특정증권등소유상황보고서",
-            "profit": "+ 공시 우호"
+            "action": "매도",
+            "note": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
+            "profit": "- 공시 주의"
           }
         ],
         "reasoning": [
@@ -377,9 +377,9 @@
         "operatingIncomeSummary": "영업이익 11조 4,678억",
         "debtRatioSummary": "부채비율 189%",
         "hasPriceData": true,
-        "currentPriceLabel": "277,000원",
-        "priceChangeLabel": "-3,000원",
-        "priceChangeRateLabel": "-1.07%",
+        "currentPriceLabel": "278,000원",
+        "priceChangeLabel": "-2,000원",
+        "priceChangeRateLabel": "-0.71%",
         "priceAsOfLabel": "2026.12.10 기준",
         "priceSourceLabel": "Yahoo Finance 개인용 시세",
         "trend": "up",
@@ -388,7 +388,7 @@
         "upProbability": 57,
         "downProbability": 43,
         "volatilityRange": "±4.4%",
-        "rangeNote": "277,000원 · 전일 대비 -3,000원 (-1.07%)",
+        "rangeNote": "278,000원 · 전일 대비 -2,000원 (-0.71%)",
         "riskScore": 50,
         "riskStatusLabel": "안정 구간",
         "riskComment": "완만한 비중 확대 가능",
@@ -522,9 +522,9 @@
         "operatingIncomeSummary": "영업이익 2조 2,081억",
         "debtRatioSummary": "부채비율 142%",
         "hasPriceData": true,
-        "currentPriceLabel": "165,900원",
-        "priceChangeLabel": "-3,700원",
-        "priceChangeRateLabel": "-2.18%",
+        "currentPriceLabel": "164,500원",
+        "priceChangeLabel": "-5,100원",
+        "priceChangeRateLabel": "-3.01%",
         "priceAsOfLabel": "2026.12.10 기준",
         "priceSourceLabel": "Yahoo Finance 개인용 시세",
         "trend": "up",
@@ -533,7 +533,7 @@
         "upProbability": 58,
         "downProbability": 42,
         "volatilityRange": "±4.3%",
-        "rangeNote": "165,900원 · 전일 대비 -3,700원 (-2.18%)",
+        "rangeNote": "164,500원 · 전일 대비 -5,100원 (-3.01%)",
         "riskScore": 47,
         "riskStatusLabel": "안정 구간",
         "riskComment": "완만한 비중 확대 가능",
@@ -667,9 +667,9 @@
         "operatingIncomeSummary": "영업이익 7,320억",
         "debtRatioSummary": "부채비율 182%",
         "hasPriceData": true,
-        "currentPriceLabel": "31,300원",
-        "priceChangeLabel": "-450원",
-        "priceChangeRateLabel": "-1.42%",
+        "currentPriceLabel": "32,000원",
+        "priceChangeLabel": "+250원",
+        "priceChangeRateLabel": "+0.79%",
         "priceAsOfLabel": "2026.12.10 기준",
         "priceSourceLabel": "Yahoo Finance 개인용 시세",
         "trend": "down",
@@ -678,7 +678,7 @@
         "upProbability": 35,
         "downProbability": 65,
         "volatilityRange": "±5.9%",
-        "rangeNote": "31,300원 · 전일 대비 -450원 (-1.42%)",
+        "rangeNote": "32,000원 · 전일 대비 +250원 (+0.79%)",
         "riskScore": 88,
         "riskStatusLabel": "변동성 확대 구간",
         "riskComment": "분할 접근 권장",
@@ -800,7 +800,7 @@
         "backtestWarning": "공시 기반 참고치일 뿐 실제 수익률을 보장하지 않아."
       }
     ],
-    "generatedAt": "2026-12-10T01:58:21.720Z",
+    "generatedAt": "2026-12-10T16:22:40.919Z",
     "sourceLabel": "OpenDART 기반 재무/공시 해석 + Yahoo Finance 개인용 시세"
   }
 }
