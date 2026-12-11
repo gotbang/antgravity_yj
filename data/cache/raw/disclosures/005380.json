@@ -1,8 +1,19 @@
 {
   "key": "raw:disclosures:005380",
-  "updatedAt": "2026-12-10T16:22:39.758Z",
-  "expiresAt": "2026-12-10T18:22:39.758Z",
+  "updatedAt": "2026-12-11T08:07:45.653Z",
+  "expiresAt": "2026-12-11T10:07:45.653Z",
   "data": [
+    {
+      "corp_code": "00164742",
+      "corp_name": "현대자동차",
+      "stock_code": "005380",
+      "corp_cls": "Y",
+      "report_nm": "특수관계인으로부터기타유가증권매수",
+      "rcept_no": "20261211000544",
+      "flr_nm": "현대자동차",
+      "rcept_dt": "20261211",
+      "rm": "공"
+    },
     {
       "corp_code": "00164742",
       "corp_name": "현대자동차",
@@ -78,17 +89,6 @@
       "rcept_no": "20261124000343",
       "flr_nm": "현대자동차",
       "rcept_dt": "20261124",
-      "rm": ""
-    },
-    {
-      "corp_code": "00164742",
-      "corp_name": "현대자동차",
-      "stock_code": "005380",
-      "corp_cls": "Y",
-      "report_nm": "분기보고서 (2026.09)",
-      "rcept_no": "20261116001437",
-      "flr_nm": "현대자동차",
-      "rcept_dt": "20261116",
       "rm": ""
     }
   ]
