@@ -1,40 +1,56 @@
 {
   "key": "view:stock:005380",
-  "updatedAt": "2026-12-14T10:03:29.673Z",
-  "expiresAt": "2026-12-14T10:23:29.673Z",
+  "updatedAt": "2026-12-15T07:49:15.619Z",
+  "expiresAt": "2026-12-15T08:09:15.619Z",
   "data": {
     "symbol": "현대차",
     "stockCode": "005380",
     "corpCode": "00164742",
     "companyName": "현대자동차(주)",
     "sector": "자동차",
-    "latestDisclosureDate": "2026.12.11",
-    "latestDisclosureTitle": "특수관계인으로부터기타유가증권매수",
+    "latestDisclosureDate": "2026.12.15",
+    "latestDisclosureTitle": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
     "disclosureCount": 8,
     "revenueSummary": "매출액 186조 2,544억",
     "operatingIncomeSummary": "영업이익 11조 4,678억",
     "debtRatioSummary": "부채비율 189%",
     "hasPriceData": true,
-    "currentPriceLabel": "271,000원",
-    "priceChangeLabel": "+3,000원",
-    "priceChangeRateLabel": "+1.12%",
-    "priceAsOfLabel": "2026.12.14 기준",
+    "currentPriceLabel": "269,000원",
+    "priceChangeLabel": "-1,500원",
+    "priceChangeRateLabel": "-0.55%",
+    "priceAsOfLabel": "2026.12.15 기준",
     "priceSourceLabel": "Yahoo Finance 개인용 시세",
     "trend": "up",
-    "statusLabel": "약상승 우위",
+    "statusLabel": "상승 우위",
     "forecastLabel": "상승 예상",
-    "upProbability": 57,
-    "downProbability": 43,
-    "volatilityRange": "±4.4%",
-    "rangeNote": "271,000원 · 전일 대비 +3,000원 (+1.12%)",
-    "riskScore": 50,
+    "upProbability": 61,
+    "downProbability": 39,
+    "volatilityRange": "±4.3%",
+    "rangeNote": "269,000원 · 전일 대비 -1,500원 (-0.55%)",
+    "riskScore": 47,
     "riskStatusLabel": "안정 구간",
     "riskComment": "완만한 비중 확대 가능",
     "strategy": "분할 매수 관점 유지",
     "confidenceLabel": "최근 공시 8건 분석",
-    "accuracyRate": "61.0%",
-    "recentNote": "최근 공시: 특수관계인으로부터기타유가증권매수",
+    "accuracyRate": "64.0%",
+    "recentNote": "최근 공시: 기타경영사항(자율공시)              (배당기준일 변경 안내)",
     "history": [
+      {
+        "date": "2026.12.15",
+        "title": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
+        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801234",
+        "tone": "positive",
+        "success": true,
+        "statusLabel": "긍정"
+      },
+      {
+        "date": "2026.12.15",
+        "title": "주주명부폐쇄기간또는기준일설정              ",
+        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215801156",
+        "tone": "neutral",
+        "success": true,
+        "statusLabel": "중립"
+      },
       {
         "date": "2026.12.11",
         "title": "특수관계인으로부터기타유가증권매수",
@@ -58,50 +74,34 @@
         "tone": "neutral",
         "success": true,
         "statusLabel": "중립"
-      },
-      {
-        "date": "2026.11.30",
-        "title": "최대주주등소유주식변동신고서              ",
-        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800810",
-        "tone": "neutral",
-        "success": true,
-        "statusLabel": "중립"
-      },
-      {
-        "date": "2026.11.30",
-        "title": "대표이사(대표집행임원)변경(안내공시)              ",
-        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800361",
-        "tone": "neutral",
-        "success": true,
-        "statusLabel": "중립"
       }
     ],
     "tradeMemos": [
       {
         "symbol": "현대차",
         "action": "매수",
-        "note": "특수관계인으로부터기타유가증권매수",
+        "note": "기타경영사항(자율공시)              (배당기준일 변경 안내)",
         "profit": "+ 공시 우호"
       },
       {
         "symbol": "현대차",
         "action": "매수",
-        "note": "영업(잠정)실적(공정공시)              ",
+        "note": "주주명부폐쇄기간또는기준일설정              ",
         "profit": "+ 공시 우호"
       }
     ],
     "reasoning": [
       {
         "title": "변동성 상태",
-        "description": "최근 공시 8건을 기준으로 변동 범위를 ±4.4%로 해석하고 있어."
+        "description": "최근 공시 8건을 기준으로 변동 범위를 ±4.3%로 해석하고 있어."
       },
       {
         "title": "추세 강도",
-        "description": "1건의 우호 신호와 0건의 경계 신호를 함께 보고 있어."
+        "description": "2건의 우호 신호와 0건의 경계 신호를 함께 보고 있어."
       },
       {
         "title": "과거 유사 패턴 성공률",
-        "description": "현재 점수 기준 예상 적중률은 65% 수준으로 보고 있어."
+        "description": "현재 점수 기준 예상 적중률은 69% 수준으로 보고 있어."
       }
     ],
     "strategyGuide": [
@@ -134,16 +134,16 @@
     "technicalIndicators": [
       {
         "label": "최근 공시 톤",
-        "value": "약상승 우위",
+        "value": "상승 우위",
         "description": "공시 감정 해석"
       },
       {
         "label": "리스크 점수",
-        "value": "50",
+        "value": "47",
         "description": "100점 기준"
       }
     ],
-    "backtestReturn": "52.0%",
+    "backtestReturn": "56.0%",
     "backtestDescription": "최근 공시 신호를 단순 추적했을 때의 참고 수익률이야.",
     "backtestWarning": "공시 기반 참고치일 뿐 실제 수익률을 보장하지 않아."
   }
