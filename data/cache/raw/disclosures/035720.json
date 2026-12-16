@@ -1,8 +1,19 @@
 {
   "key": "raw:disclosures:035720",
-  "updatedAt": "2026-12-15T07:49:05.439Z",
-  "expiresAt": "2026-12-15T09:49:05.439Z",
+  "updatedAt": "2026-12-16T03:19:41.585Z",
+  "expiresAt": "2026-12-16T05:19:41.585Z",
   "data": [
+    {
+      "corp_code": "00258801",
+      "corp_name": "카카오",
+      "stock_code": "035720",
+      "corp_cls": "Y",
+      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
+      "rcept_no": "20261216800180",
+      "flr_nm": "카카오",
+      "rcept_dt": "20261216",
+      "rm": "유"
+    },
     {
       "corp_code": "00258801",
       "corp_name": "카카오",
@@ -76,17 +87,6 @@
       "corp_cls": "Y",
       "report_nm": "[기재정정]주식매수선택권부여에관한신고",
       "rcept_no": "20261208000181",
-      "flr_nm": "카카오",
-      "rcept_dt": "20261208",
-      "rm": ""
-    },
-    {
-      "corp_code": "00258801",
-      "corp_name": "카카오",
-      "stock_code": "035720",
-      "corp_cls": "Y",
-      "report_nm": "[기재정정]주식매수선택권부여에관한신고",
-      "rcept_no": "20261208000178",
       "flr_nm": "카카오",
       "rcept_dt": "20261208",
       "rm": ""
