@@ -1,8 +1,52 @@
 {
   "key": "raw:disclosures:000660",
-  "updatedAt": "2026-12-17T02:38:14.415Z",
-  "expiresAt": "2026-12-17T04:38:14.415Z",
+  "updatedAt": "2026-12-17T09:02:31.054Z",
+  "expiresAt": "2026-12-17T11:02:31.054Z",
   "data": [
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_no": "20261217000584",
+      "flr_nm": "김경훈",
+      "rcept_dt": "20261217",
+      "rm": ""
+    },
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_no": "20261217000579",
+      "flr_nm": "이강욱",
+      "rcept_dt": "20261217",
+      "rm": ""
+    },
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_no": "20261217000575",
+      "flr_nm": "안현",
+      "rcept_dt": "20261217",
+      "rm": ""
+    },
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
+      "rcept_no": "20261217800724",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "20261217",
+      "rm": "유"
+    },
     {
       "corp_code": "00164779",
       "corp_name": "SK하이닉스",
@@ -46,50 +90,6 @@
       "flr_nm": "이상락",
       "rcept_dt": "20261209",
       "rm": "정"
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "조회공시요구(풍문또는보도)에대한답변(부인)              ",
-      "rcept_no": "20261208800566",
-      "flr_nm": "SK하이닉스",
-      "rcept_dt": "20261208",
-      "rm": "유"
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_no": "20261203000407",
-      "flr_nm": "정인철",
-      "rcept_dt": "20261203",
-      "rm": ""
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_no": "20261203000402",
-      "flr_nm": "김주선",
-      "rcept_dt": "20261203",
-      "rm": ""
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "조회공시요구(풍문또는보도)에대한답변(부인)              ",
-      "rcept_no": "20261201800674",
-      "flr_nm": "SK하이닉스",
-      "rcept_dt": "20261201",
-      "rm": "유"
     }
   ]
 }
