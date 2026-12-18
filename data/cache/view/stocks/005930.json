@@ -1,23 +1,23 @@
 {
   "key": "view:stock:005930",
-  "updatedAt": "2026-12-18T03:14:36.425Z",
-  "expiresAt": "2026-12-18T03:34:36.425Z",
+  "updatedAt": "2026-12-18T09:54:30.966Z",
+  "expiresAt": "2026-12-18T10:14:30.966Z",
   "data": {
     "symbol": "삼성전자",
     "stockCode": "005930",
     "corpCode": "00126380",
     "companyName": "삼성전자(주)",
     "sector": "반도체",
-    "latestDisclosureDate": "2026.12.15",
-    "latestDisclosureTitle": "임원ㆍ주요주주특정증권등소유상황보고서",
+    "latestDisclosureDate": "2026.12.18",
+    "latestDisclosureTitle": "주식등의대량보유상황보고서(일반)",
     "disclosureCount": 8,
     "revenueSummary": "매출액 333조 6,059억",
     "operatingIncomeSummary": "영업이익 43조 6,010억",
     "debtRatioSummary": "부채비율 30%",
     "hasPriceData": true,
-    "currentPriceLabel": "178,900원",
-    "priceChangeLabel": "+3,000원",
-    "priceChangeRateLabel": "+1.71%",
+    "currentPriceLabel": "178,100원",
+    "priceChangeLabel": "+2,200원",
+    "priceChangeRateLabel": "+1.25%",
     "priceAsOfLabel": "2026.12.18 기준",
     "priceSourceLabel": "Yahoo Finance 개인용 시세",
     "trend": "up",
@@ -26,15 +26,23 @@
     "upProbability": 65,
     "downProbability": 35,
     "volatilityRange": "±4.2%",
-    "rangeNote": "178,900원 · 전일 대비 +3,000원 (+1.71%)",
+    "rangeNote": "178,100원 · 전일 대비 +2,200원 (+1.25%)",
     "riskScore": 44,
     "riskStatusLabel": "안정 구간",
     "riskComment": "완만한 비중 확대 가능",
     "strategy": "분할 매수 관점 유지",
     "confidenceLabel": "최근 공시 8건 분석",
     "accuracyRate": "62.0%",
-    "recentNote": "최근 공시: 임원ㆍ주요주주특정증권등소유상황보고서",
+    "recentNote": "최근 공시: 주식등의대량보유상황보고서(일반)",
     "history": [
+      {
+        "date": "2026.12.18",
+        "title": "주식등의대량보유상황보고서(일반)",
+        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000460",
+        "tone": "neutral",
+        "success": true,
+        "statusLabel": "중립"
+      },
       {
         "date": "2026.12.15",
         "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -66,27 +74,19 @@
         "tone": "negative",
         "success": false,
         "statusLabel": "주의"
-      },
-      {
-        "date": "2026.12.09",
-        "title": "타법인주식및출자증권취득결정(종속회사의주요경영사항)              ",
-        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800009",
-        "tone": "positive",
-        "success": true,
-        "statusLabel": "긍정"
       }
     ],
     "tradeMemos": [
       {
         "symbol": "삼성전자",
         "action": "매수",
-        "note": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "note": "주식등의대량보유상황보고서(일반)",
         "profit": "+ 공시 우호"
       },
       {
         "symbol": "삼성전자",
         "action": "매수",
-        "note": "최대주주등소유주식변동신고서              ",
+        "note": "임원ㆍ주요주주특정증권등소유상황보고서",
         "profit": "+ 공시 우호"
       }
     ],
