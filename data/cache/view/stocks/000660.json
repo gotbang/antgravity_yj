@@ -1,76 +1,76 @@
 {
   "key": "view:stock:000660",
-  "updatedAt": "2026-12-22T03:24:15.641Z",
-  "expiresAt": "2026-12-22T03:44:15.641Z",
+  "updatedAt": "2026-12-22T10:34:38.177Z",
+  "expiresAt": "2026-12-22T10:54:38.177Z",
   "data": {
     "symbol": "SK하이닉스",
     "stockCode": "000660",
     "corpCode": "00164779",
     "companyName": "에스케이하이닉스(주)",
     "sector": "반도체",
-    "latestDisclosureDate": "2026.12.21",
-    "latestDisclosureTitle": "자기주식취득결과보고서",
+    "latestDisclosureDate": "2026.12.22",
+    "latestDisclosureTitle": "특수관계인에대한증여",
     "disclosureCount": 8,
     "revenueSummary": "매출액 97조 1,466억",
     "operatingIncomeSummary": "영업이익 47조 2,063억",
     "debtRatioSummary": "부채비율 46%",
     "hasPriceData": true,
-    "currentPriceLabel": "1,191,000원",
-    "priceChangeLabel": "+36,000원",
-    "priceChangeRateLabel": "+3.12%",
+    "currentPriceLabel": "1,182,000원",
+    "priceChangeLabel": "+27,000원",
+    "priceChangeRateLabel": "+2.34%",
     "priceAsOfLabel": "2026.12.22 기준",
     "priceSourceLabel": "Yahoo Finance 개인용 시세",
     "trend": "up",
     "statusLabel": "상승 우위",
     "forecastLabel": "상승 예상",
-    "upProbability": 61,
-    "downProbability": 39,
-    "volatilityRange": "±4.3%",
-    "rangeNote": "1,191,000원 · 전일 대비 +36,000원 (+3.12%)",
-    "riskScore": 47,
+    "upProbability": 62,
+    "downProbability": 38,
+    "volatilityRange": "±4.1%",
+    "rangeNote": "1,182,000원 · 전일 대비 +27,000원 (+2.34%)",
+    "riskScore": 42,
     "riskStatusLabel": "안정 구간",
     "riskComment": "완만한 비중 확대 가능",
     "strategy": "분할 매수 관점 유지",
     "confidenceLabel": "최근 공시 8건 분석",
-    "accuracyRate": "59.0%",
-    "recentNote": "최근 공시: 자기주식취득결과보고서",
+    "accuracyRate": "58.0%",
+    "recentNote": "최근 공시: 특수관계인에대한증여",
     "history": [
       {
-        "date": "2026.12.21",
-        "title": "자기주식취득결과보고서",
-        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000336",
-        "tone": "positive",
-        "success": true,
-        "statusLabel": "긍정"
-      },
-      {
-        "date": "2026.12.17",
-        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000584",
+        "date": "2026.12.22",
+        "title": "특수관계인에대한증여",
+        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000515",
         "tone": "neutral",
         "success": true,
         "statusLabel": "중립"
       },
       {
-        "date": "2026.12.17",
-        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000579",
+        "date": "2026.12.22",
+        "title": "특수관계인에대한부동산임대",
+        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000511",
         "tone": "neutral",
         "success": true,
         "statusLabel": "중립"
       },
       {
-        "date": "2026.12.17",
-        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000575",
+        "date": "2026.12.22",
+        "title": "특수관계인에대한부동산임대",
+        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000509",
         "tone": "neutral",
         "success": true,
         "statusLabel": "중립"
       },
       {
-        "date": "2026.12.17",
-        "title": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
-        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800724",
+        "date": "2026.12.22",
+        "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000498",
+        "tone": "neutral",
+        "success": true,
+        "statusLabel": "중립"
+      },
+      {
+        "date": "2026.12.22",
+        "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000481",
         "tone": "neutral",
         "success": true,
         "statusLabel": "중립"
@@ -80,28 +80,28 @@
       {
         "symbol": "SK하이닉스",
         "action": "매수",
-        "note": "자기주식취득결과보고서",
+        "note": "특수관계인에대한증여",
         "profit": "+ 공시 우호"
       },
       {
         "symbol": "SK하이닉스",
         "action": "매수",
-        "note": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "note": "특수관계인에대한부동산임대",
         "profit": "+ 공시 우호"
       }
     ],
     "reasoning": [
       {
         "title": "변동성 상태",
-        "description": "최근 공시 8건을 기준으로 변동 범위를 ±4.3%로 해석하고 있어."
+        "description": "최근 공시 8건을 기준으로 변동 범위를 ±4.1%로 해석하고 있어."
       },
       {
         "title": "추세 강도",
-        "description": "1건의 우호 신호와 1건의 경계 신호를 함께 보고 있어."
+        "description": "0건의 우호 신호와 0건의 경계 신호를 함께 보고 있어."
       },
       {
         "title": "과거 유사 패턴 성공률",
-        "description": "현재 점수 기준 예상 적중률은 69% 수준으로 보고 있어."
+        "description": "현재 점수 기준 예상 적중률은 70% 수준으로 보고 있어."
       }
     ],
     "strategyGuide": [
@@ -139,11 +139,11 @@
       },
       {
         "label": "리스크 점수",
-        "value": "47",
+        "value": "42",
         "description": "100점 기준"
       }
     ],
-    "backtestReturn": "56.0%",
+    "backtestReturn": "58.0%",
     "backtestDescription": "최근 공시 신호를 단순 추적했을 때의 참고 수익률이야.",
     "backtestWarning": "공시 기반 참고치일 뿐 실제 수익률을 보장하지 않아."
   }

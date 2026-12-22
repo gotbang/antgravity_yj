@@ -1,95 +1,95 @@
 {
   "key": "raw:disclosures:000660",
-  "updatedAt": "2026-12-22T03:24:08.633Z",
-  "expiresAt": "2026-12-22T05:24:08.633Z",
+  "updatedAt": "2026-12-22T10:34:30.515Z",
+  "expiresAt": "2026-12-22T12:34:30.515Z",
   "data": [
     {
       "corp_code": "00164779",
       "corp_name": "SK하이닉스",
       "stock_code": "000660",
       "corp_cls": "Y",
-      "report_nm": "자기주식취득결과보고서",
-      "rcept_no": "20261221000336",
+      "report_nm": "특수관계인에대한증여",
+      "rcept_no": "20261222000515",
       "flr_nm": "SK하이닉스",
-      "rcept_dt": "20261221",
-      "rm": ""
+      "rcept_dt": "20261222",
+      "rm": "공"
     },
     {
       "corp_code": "00164779",
       "corp_name": "SK하이닉스",
       "stock_code": "000660",
       "corp_cls": "Y",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_no": "20261217000584",
-      "flr_nm": "김경훈",
-      "rcept_dt": "20261217",
-      "rm": ""
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_no": "20261217000579",
-      "flr_nm": "이강욱",
-      "rcept_dt": "20261217",
-      "rm": ""
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_no": "20261217000575",
-      "flr_nm": "안현",
-      "rcept_dt": "20261217",
-      "rm": ""
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
-      "rcept_no": "20261217800724",
+      "report_nm": "특수관계인에대한부동산임대",
+      "rcept_no": "20261222000511",
       "flr_nm": "SK하이닉스",
-      "rcept_dt": "20261217",
-      "rm": "유"
+      "rcept_dt": "20261222",
+      "rm": "공"
     },
     {
       "corp_code": "00164779",
       "corp_name": "SK하이닉스",
       "stock_code": "000660",
       "corp_cls": "Y",
-      "report_nm": "주주명부폐쇄기간또는기준일설정              ",
-      "rcept_no": "20261215801205",
+      "report_nm": "특수관계인에대한부동산임대",
+      "rcept_no": "20261222000509",
       "flr_nm": "SK하이닉스",
-      "rcept_dt": "20261215",
-      "rm": "유"
+      "rcept_dt": "20261222",
+      "rm": "공"
     },
     {
       "corp_code": "00164779",
       "corp_name": "SK하이닉스",
       "stock_code": "000660",
       "corp_cls": "Y",
-      "report_nm": "주요사항보고서(자기주식처분결정)",
-      "rcept_no": "20261210000762",
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "rcept_no": "20261222000498",
       "flr_nm": "SK하이닉스",
-      "rcept_dt": "20261210",
-      "rm": ""
+      "rcept_dt": "20261222",
+      "rm": "공"
     },
     {
       "corp_code": "00164779",
       "corp_name": "SK하이닉스",
       "stock_code": "000660",
       "corp_cls": "Y",
-      "report_nm": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcept_no": "20261209000475",
-      "flr_nm": "이상락",
-      "rcept_dt": "20261209",
-      "rm": ""
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "rcept_no": "20261222000481",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "20261222",
+      "rm": "공"
+    },
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래변경",
+      "rcept_no": "20261222000475",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "20261222",
+      "rm": "공"
+    },
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "rcept_no": "20261222000469",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "20261222",
+      "rm": "공"
+    },
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래변경",
+      "rcept_no": "20261222000461",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "20261222",
+      "rm": "공"
     }
   ]
 }
