@@ -1,8 +1,63 @@
 {
   "key": "raw:disclosures:000660",
-  "updatedAt": "2026-12-24T02:03:31.926Z",
-  "expiresAt": "2026-12-24T04:03:31.926Z",
+  "updatedAt": "2026-12-24T09:03:59.049Z",
+  "expiresAt": "2026-12-24T11:03:59.049Z",
   "data": [
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "rcept_no": "20261224000239",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "20261224",
+      "rm": "공"
+    },
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "특수관계인과의내부거래",
+      "rcept_no": "20261224000228",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "20261224",
+      "rm": "공"
+    },
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "rcept_no": "20261224000217",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "20261224",
+      "rm": "공"
+    },
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "특수관계인과의내부거래",
+      "rcept_no": "20261224000206",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "20261224",
+      "rm": "공"
+    },
+    {
+      "corp_code": "00164779",
+      "corp_name": "SK하이닉스",
+      "stock_code": "000660",
+      "corp_cls": "Y",
+      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
+      "rcept_no": "20261224000202",
+      "flr_nm": "SK하이닉스",
+      "rcept_dt": "20261224",
+      "rm": "공"
+    },
     {
       "corp_code": "00164779",
       "corp_name": "SK하이닉스",
@@ -32,61 +87,6 @@
       "corp_cls": "Y",
       "report_nm": "특수관계인에대한부동산임대",
       "rcept_no": "20261222000511",
-      "flr_nm": "SK하이닉스",
-      "rcept_dt": "20261222",
-      "rm": "공"
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "특수관계인에대한부동산임대",
-      "rcept_no": "20261222000509",
-      "flr_nm": "SK하이닉스",
-      "rcept_dt": "20261222",
-      "rm": "공"
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "rcept_no": "20261222000498",
-      "flr_nm": "SK하이닉스",
-      "rcept_dt": "20261222",
-      "rm": "공"
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "rcept_no": "20261222000481",
-      "flr_nm": "SK하이닉스",
-      "rcept_dt": "20261222",
-      "rm": "공"
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래변경",
-      "rcept_no": "20261222000475",
-      "flr_nm": "SK하이닉스",
-      "rcept_dt": "20261222",
-      "rm": "공"
-    },
-    {
-      "corp_code": "00164779",
-      "corp_name": "SK하이닉스",
-      "stock_code": "000660",
-      "corp_cls": "Y",
-      "report_nm": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "rcept_no": "20261222000469",
       "flr_nm": "SK하이닉스",
       "rcept_dt": "20261222",
       "rm": "공"
