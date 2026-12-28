@@ -1,7 +1,7 @@
 {
   "key": "view:market-summary",
-  "updatedAt": "2026-12-28T00:25:44.255Z",
-  "expiresAt": "2026-12-28T00:55:44.255Z",
+  "updatedAt": "2026-12-28T07:06:59.701Z",
+  "expiresAt": "2026-12-28T07:36:59.701Z",
   "data": {
     "moodTitle": "관망 유지",
     "moodDescription": "공시와 재무 흐름을 보면 전체적으로는 버틸 힘이 있는 구간이야.",
@@ -19,9 +19,17 @@
     "marketDownProbability": 46,
     "marketVolatilityRange": "±4.9%",
     "marketRiskScore": 58,
-    "confidenceRecentAccuracy": "60.0%",
-    "confidenceOverallAccuracy": "65.0%",
+    "confidenceRecentAccuracy": "61.0%",
+    "confidenceOverallAccuracy": "66.0%",
     "marketHistory": [
+      {
+        "date": "2026.12.28",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000181",
+        "tone": "neutral",
+        "success": true,
+        "statusLabel": "중립"
+      },
       {
         "date": "2026.12.18",
         "title": "주식등의대량보유상황보고서(일반)",
@@ -53,21 +61,13 @@
         "tone": "positive",
         "success": true,
         "statusLabel": "긍정"
-      },
-      {
-        "date": "2026.12.09",
-        "title": "유상증자결정(종속회사의주요경영사항)              ",
-        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011",
-        "tone": "negative",
-        "success": false,
-        "statusLabel": "주의"
       }
     ],
-    "positiveNewsRatio": 50,
-    "negativeNewsRatio": 50,
+    "positiveNewsRatio": 60,
+    "negativeNewsRatio": 40,
     "keywords": [
-      "주식등의대량보유상황보고서(일반)",
       "임원ㆍ주요주주특정증권등소유상황보고서",
+      "주식등의대량보유상황보고서(일반)",
       "최대주주등소유주식변동신고서",
       "타법인주식및출자증권취득결정"
     ],
@@ -80,16 +80,16 @@
         "corpCode": "00126380",
         "companyName": "삼성전자(주)",
         "sector": "반도체",
-        "latestDisclosureDate": "2026.12.18",
-        "latestDisclosureTitle": "주식등의대량보유상황보고서(일반)",
+        "latestDisclosureDate": "2026.12.28",
+        "latestDisclosureTitle": "임원ㆍ주요주주특정증권등소유상황보고서",
         "disclosureCount": 8,
         "revenueSummary": "매출액 333조 6,059억",
         "operatingIncomeSummary": "영업이익 43조 6,010억",
         "debtRatioSummary": "부채비율 30%",
         "hasPriceData": true,
-        "currentPriceLabel": "180,600원",
-        "priceChangeLabel": "+2,500원",
-        "priceChangeRateLabel": "+1.40%",
+        "currentPriceLabel": "178,700원",
+        "priceChangeLabel": "+600원",
+        "priceChangeRateLabel": "+0.34%",
         "priceAsOfLabel": "2026.12.28 기준",
         "priceSourceLabel": "Yahoo Finance 개인용 시세",
         "trend": "up",
@@ -98,15 +98,23 @@
         "upProbability": 65,
         "downProbability": 35,
         "volatilityRange": "±4.2%",
-        "rangeNote": "180,600원 · 전일 대비 +2,500원 (+1.40%)",
+        "rangeNote": "178,700원 · 전일 대비 +600원 (+0.34%)",
         "riskScore": 44,
         "riskStatusLabel": "안정 구간",
         "riskComment": "완만한 비중 확대 가능",
         "strategy": "분할 매수 관점 유지",
         "confidenceLabel": "최근 공시 8건 분석",
         "accuracyRate": "62.0%",
-        "recentNote": "최근 공시: 주식등의대량보유상황보고서(일반)",
+        "recentNote": "최근 공시: 임원ㆍ주요주주특정증권등소유상황보고서",
         "history": [
+          {
+            "date": "2026.12.28",
+            "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000181",
+            "tone": "neutral",
+            "success": true,
+            "statusLabel": "중립"
+          },
           {
             "date": "2026.12.18",
             "title": "주식등의대량보유상황보고서(일반)",
@@ -138,27 +146,19 @@
             "tone": "positive",
             "success": true,
             "statusLabel": "긍정"
-          },
-          {
-            "date": "2026.12.09",
-            "title": "유상증자결정(종속회사의주요경영사항)              ",
-            "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800011",
-            "tone": "negative",
-            "success": false,
-            "statusLabel": "주의"
           }
         ],
         "tradeMemos": [
           {
             "symbol": "삼성전자",
             "action": "매수",
-            "note": "주식등의대량보유상황보고서(일반)",
+            "note": "임원ㆍ주요주주특정증권등소유상황보고서",
             "profit": "+ 공시 우호"
           },
           {
             "symbol": "삼성전자",
             "action": "매수",
-            "note": "임원ㆍ주요주주특정증권등소유상황보고서",
+            "note": "주식등의대량보유상황보고서(일반)",
             "profit": "+ 공시 우호"
           }
         ],
@@ -232,9 +232,9 @@
         "operatingIncomeSummary": "영업이익 47조 2,063억",
         "debtRatioSummary": "부채비율 46%",
         "hasPriceData": true,
-        "currentPriceLabel": "1,159,000원",
-        "priceChangeLabel": "-66,000원",
-        "priceChangeRateLabel": "-5.39%",
+        "currentPriceLabel": "1,134,000원",
+        "priceChangeLabel": "-91,000원",
+        "priceChangeRateLabel": "-7.43%",
         "priceAsOfLabel": "2026.12.28 기준",
         "priceSourceLabel": "Yahoo Finance 개인용 시세",
         "trend": "up",
@@ -243,7 +243,7 @@
         "upProbability": 66,
         "downProbability": 34,
         "volatilityRange": "±4.0%",
-        "rangeNote": "1,159,000원 · 전일 대비 -66,000원 (-5.39%)",
+        "rangeNote": "1,134,000원 · 전일 대비 -91,000원 (-7.43%)",
         "riskScore": 39,
         "riskStatusLabel": "안정 구간",
         "riskComment": "완만한 비중 확대 가능",
@@ -377,9 +377,9 @@
         "operatingIncomeSummary": "영업이익 11조 4,678억",
         "debtRatioSummary": "부채비율 189%",
         "hasPriceData": true,
-        "currentPriceLabel": "314,500원",
-        "priceChangeLabel": "+42,000원",
-        "priceChangeRateLabel": "+15.41%",
+        "currentPriceLabel": "311,000원",
+        "priceChangeLabel": "+38,500원",
+        "priceChangeRateLabel": "+14.13%",
         "priceAsOfLabel": "2026.12.28 기준",
         "priceSourceLabel": "Yahoo Finance 개인용 시세",
         "trend": "up",
@@ -388,7 +388,7 @@
         "upProbability": 61,
         "downProbability": 39,
         "volatilityRange": "±4.3%",
-        "rangeNote": "314,500원 · 전일 대비 +42,000원 (+15.41%)",
+        "rangeNote": "311,000원 · 전일 대비 +38,500원 (+14.13%)",
         "riskScore": 47,
         "riskStatusLabel": "안정 구간",
         "riskComment": "완만한 비중 확대 가능",
@@ -522,9 +522,9 @@
         "operatingIncomeSummary": "영업이익 2조 2,081억",
         "debtRatioSummary": "부채비율 142%",
         "hasPriceData": true,
-        "currentPriceLabel": "153,700원",
-        "priceChangeLabel": "+2,800원",
-        "priceChangeRateLabel": "+1.86%",
+        "currentPriceLabel": "154,600원",
+        "priceChangeLabel": "+3,700원",
+        "priceChangeRateLabel": "+2.45%",
         "priceAsOfLabel": "2026.12.28 기준",
         "priceSourceLabel": "Yahoo Finance 개인용 시세",
         "trend": "down",
@@ -533,7 +533,7 @@
         "upProbability": 43,
         "downProbability": 57,
         "volatilityRange": "±5.2%",
-        "rangeNote": "153,700원 · 전일 대비 +2,800원 (+1.86%)",
+        "rangeNote": "154,600원 · 전일 대비 +3,700원 (+2.45%)",
         "riskScore": 71,
         "riskStatusLabel": "변동성 확대 구간",
         "riskComment": "분할 접근 권장",
@@ -667,9 +667,9 @@
         "operatingIncomeSummary": "영업이익 7,320억",
         "debtRatioSummary": "부채비율 182%",
         "hasPriceData": true,
-        "currentPriceLabel": "30,550원",
-        "priceChangeLabel": "+1,300원",
-        "priceChangeRateLabel": "+4.44%",
+        "currentPriceLabel": "30,750원",
+        "priceChangeLabel": "+1,500원",
+        "priceChangeRateLabel": "+5.13%",
         "priceAsOfLabel": "2026.12.28 기준",
         "priceSourceLabel": "Yahoo Finance 개인용 시세",
         "trend": "down",
@@ -678,7 +678,7 @@
         "upProbability": 35,
         "downProbability": 65,
         "volatilityRange": "±5.9%",
-        "rangeNote": "30,550원 · 전일 대비 +1,300원 (+4.44%)",
+        "rangeNote": "30,750원 · 전일 대비 +1,500원 (+5.13%)",
         "riskScore": 88,
         "riskStatusLabel": "변동성 확대 구간",
         "riskComment": "분할 접근 권장",
@@ -800,7 +800,7 @@
         "backtestWarning": "공시 기반 참고치일 뿐 실제 수익률을 보장하지 않아."
       }
     ],
-    "generatedAt": "2026-12-28T00:25:44.255Z",
+    "generatedAt": "2026-12-28T07:06:59.701Z",
     "sourceLabel": "OpenDART 기반 재무/공시 해석 + Yahoo Finance 개인용 시세"
   }
 }

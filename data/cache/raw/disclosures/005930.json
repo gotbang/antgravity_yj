@@ -1,8 +1,19 @@
 {
   "key": "raw:disclosures:005930",
-  "updatedAt": "2026-12-28T00:25:35.029Z",
-  "expiresAt": "2026-12-28T02:25:35.029Z",
+  "updatedAt": "2026-12-28T07:06:58.694Z",
+  "expiresAt": "2026-12-28T09:06:58.694Z",
   "data": [
+    {
+      "corp_code": "00126380",
+      "corp_name": "삼성전자",
+      "stock_code": "005930",
+      "corp_cls": "Y",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_no": "20261228000181",
+      "flr_nm": "김경륜",
+      "rcept_dt": "20261228",
+      "rm": ""
+    },
     {
       "corp_code": "00126380",
       "corp_name": "삼성전자",
@@ -79,17 +90,6 @@
       "flr_nm": "한정훈",
       "rcept_dt": "20261207",
       "rm": ""
-    },
-    {
-      "corp_code": "00126380",
-      "corp_name": "삼성전자",
-      "stock_code": "005930",
-      "corp_cls": "Y",
-      "report_nm": "조회공시요구(풍문또는보도)에대한답변(미확정)              ",
-      "rcept_no": "20261207800533",
-      "flr_nm": "삼성전자",
-      "rcept_dt": "20261207",
-      "rm": "유"
     }
   ]
 }
