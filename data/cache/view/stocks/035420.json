@@ -1,40 +1,56 @@
 {
   "key": "view:stock:035420",
-  "updatedAt": "2026-12-29T01:32:29.914Z",
-  "expiresAt": "2026-12-29T01:52:29.914Z",
+  "updatedAt": "2026-12-29T08:56:46.534Z",
+  "expiresAt": "2026-12-29T09:16:46.534Z",
   "data": {
     "symbol": "NAVER",
     "stockCode": "035420",
     "corpCode": "00266961",
     "companyName": "네이버(주)",
     "sector": "플랫폼",
-    "latestDisclosureDate": "2026.12.17",
+    "latestDisclosureDate": "2026.12.29",
     "latestDisclosureTitle": "임원ㆍ주요주주특정증권등소유상황보고서",
     "disclosureCount": 8,
     "revenueSummary": "매출액 12조 350억",
     "operatingIncomeSummary": "영업이익 2조 2,081억",
     "debtRatioSummary": "부채비율 142%",
     "hasPriceData": true,
-    "currentPriceLabel": "158,000원",
-    "priceChangeLabel": "+1,400원",
-    "priceChangeRateLabel": "+0.89%",
+    "currentPriceLabel": "157,700원",
+    "priceChangeLabel": "+1,100원",
+    "priceChangeRateLabel": "+0.70%",
     "priceAsOfLabel": "2026.12.29 기준",
     "priceSourceLabel": "Yahoo Finance 개인용 시세",
-    "trend": "down",
+    "trend": "neutral",
     "statusLabel": "중립",
-    "forecastLabel": "하락 예상",
-    "upProbability": 43,
-    "downProbability": 57,
-    "volatilityRange": "±5.2%",
-    "rangeNote": "158,000원 · 전일 대비 +1,400원 (+0.89%)",
-    "riskScore": 71,
-    "riskStatusLabel": "변동성 확대 구간",
-    "riskComment": "분할 접근 권장",
+    "forecastLabel": "중립 예상",
+    "upProbability": 53,
+    "downProbability": 47,
+    "volatilityRange": "±4.6%",
+    "rangeNote": "157,700원 · 전일 대비 +1,100원 (+0.70%)",
+    "riskScore": 55,
+    "riskStatusLabel": "경계 구간",
+    "riskComment": "관망 우선",
     "strategy": "관망 우선",
     "confidenceLabel": "최근 공시 8건 분석",
-    "accuracyRate": "52.0%",
+    "accuracyRate": "56.0%",
     "recentNote": "최근 공시: 임원ㆍ주요주주특정증권등소유상황보고서",
     "history": [
+      {
+        "date": "2026.12.29",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000487",
+        "tone": "neutral",
+        "success": true,
+        "statusLabel": "중립"
+      },
+      {
+        "date": "2026.12.29",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000479",
+        "tone": "neutral",
+        "success": true,
+        "statusLabel": "중립"
+      },
       {
         "date": "2026.12.17",
         "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -58,22 +74,6 @@
         "tone": "neutral",
         "success": true,
         "statusLabel": "중립"
-      },
-      {
-        "date": "2026.12.17",
-        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000387",
-        "tone": "neutral",
-        "success": true,
-        "statusLabel": "중립"
-      },
-      {
-        "date": "2026.12.17",
-        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000379",
-        "tone": "neutral",
-        "success": true,
-        "statusLabel": "중립"
       }
     ],
     "tradeMemos": [
@@ -93,15 +93,15 @@
     "reasoning": [
       {
         "title": "변동성 상태",
-        "description": "최근 공시 8건을 기준으로 변동 범위를 ±5.2%로 해석하고 있어."
+        "description": "최근 공시 8건을 기준으로 변동 범위를 ±4.6%로 해석하고 있어."
       },
       {
         "title": "추세 강도",
-        "description": "0건의 우호 신호와 3건의 경계 신호를 함께 보고 있어."
+        "description": "0건의 우호 신호와 1건의 경계 신호를 함께 보고 있어."
       },
       {
         "title": "과거 유사 패턴 성공률",
-        "description": "현재 점수 기준 예상 적중률은 52% 수준으로 보고 있어."
+        "description": "현재 점수 기준 예상 적중률은 61% 수준으로 보고 있어."
       }
     ],
     "strategyGuide": [
@@ -139,11 +139,11 @@
       },
       {
         "label": "리스크 점수",
-        "value": "71",
+        "value": "55",
         "description": "100점 기준"
       }
     ],
-    "backtestReturn": "36.0%",
+    "backtestReturn": "47.0%",
     "backtestDescription": "최근 공시 신호를 단순 추적했을 때의 참고 수익률이야.",
     "backtestWarning": "공시 기반 참고치일 뿐 실제 수익률을 보장하지 않아."
   }
