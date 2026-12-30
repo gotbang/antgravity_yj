@@ -1,8 +1,19 @@
 {
   "key": "raw:disclosures:035420",
-  "updatedAt": "2026-12-30T03:09:35.152Z",
-  "expiresAt": "2026-12-30T05:09:35.152Z",
+  "updatedAt": "2026-12-30T11:00:02.919Z",
+  "expiresAt": "2026-12-30T13:00:02.919Z",
   "data": [
+    {
+      "corp_code": "00266961",
+      "corp_name": "NAVER",
+      "stock_code": "035420",
+      "corp_cls": "Y",
+      "report_nm": "[기재정정]주식교환ㆍ이전결정(종속회사의주요경영사항)              ",
+      "rcept_no": "20261230800280",
+      "flr_nm": "NAVER",
+      "rcept_dt": "20261230",
+      "rm": "유"
+    },
     {
       "corp_code": "00266961",
       "corp_name": "NAVER",
@@ -79,17 +90,6 @@
       "flr_nm": "현동석",
       "rcept_dt": "20261217",
       "rm": ""
-    },
-    {
-      "corp_code": "00266961",
-      "corp_name": "NAVER",
-      "stock_code": "035420",
-      "corp_cls": "Y",
-      "report_nm": "[기재정정]타인에대한채무보증결정              ",
-      "rcept_no": "20261216801844",
-      "flr_nm": "NAVER",
-      "rcept_dt": "20261216",
-      "rm": "유"
     }
   ]
 }

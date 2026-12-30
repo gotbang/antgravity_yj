@@ -1,8 +1,19 @@
 {
   "key": "raw:disclosures:005380",
-  "updatedAt": "2026-12-30T03:09:35.023Z",
-  "expiresAt": "2026-12-30T05:09:35.023Z",
+  "updatedAt": "2026-12-30T11:00:02.863Z",
+  "expiresAt": "2026-12-30T13:00:02.863Z",
   "data": [
+    {
+      "corp_code": "00164742",
+      "corp_name": "현대자동차",
+      "stock_code": "005380",
+      "corp_cls": "Y",
+      "report_nm": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcept_no": "20261230001029",
+      "flr_nm": "박성린",
+      "rcept_dt": "20261230",
+      "rm": ""
+    },
     {
       "corp_code": "00164742",
       "corp_name": "현대자동차",
@@ -76,17 +87,6 @@
       "corp_cls": "Y",
       "report_nm": "최대주주등소유주식변동신고서              ",
       "rcept_no": "20261130800810",
-      "flr_nm": "현대자동차",
-      "rcept_dt": "20261130",
-      "rm": "유"
-    },
-    {
-      "corp_code": "00164742",
-      "corp_name": "현대자동차",
-      "stock_code": "005380",
-      "corp_cls": "Y",
-      "report_nm": "대표이사(대표집행임원)변경(안내공시)              ",
-      "rcept_no": "20261130800361",
       "flr_nm": "현대자동차",
       "rcept_dt": "20261130",
       "rm": "유"
