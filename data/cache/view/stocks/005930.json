@@ -1,14 +1,14 @@
 {
   "key": "view:stock:005930",
-  "updatedAt": "2026-12-30T23:51:25.907Z",
-  "expiresAt": "2026-12-31T00:11:25.907Z",
+  "updatedAt": "2026-12-31T04:21:57.901Z",
+  "expiresAt": "2026-12-31T04:41:57.901Z",
   "data": {
     "symbol": "삼성전자",
     "stockCode": "005930",
     "corpCode": "00126380",
     "companyName": "삼성전자(주)",
     "sector": "반도체",
-    "latestDisclosureDate": "2026.12.30",
+    "latestDisclosureDate": "2026.12.31",
     "latestDisclosureTitle": "임원ㆍ주요주주특정증권등소유상황보고서",
     "disclosureCount": 8,
     "revenueSummary": "매출액 333조 6,059억",
@@ -23,18 +23,26 @@
     "trend": "up",
     "statusLabel": "상승 우위",
     "forecastLabel": "상승 예상",
-    "upProbability": 66,
-    "downProbability": 34,
-    "volatilityRange": "±4.0%",
+    "upProbability": 62,
+    "downProbability": 38,
+    "volatilityRange": "±4.1%",
     "rangeNote": "176,100원 · 전일 대비 -2,800원 (-1.57%)",
-    "riskScore": 39,
+    "riskScore": 42,
     "riskStatusLabel": "안정 구간",
     "riskComment": "완만한 비중 확대 가능",
     "strategy": "분할 매수 관점 유지",
     "confidenceLabel": "최근 공시 8건 분석",
-    "accuracyRate": "61.0%",
+    "accuracyRate": "58.0%",
     "recentNote": "최근 공시: 임원ㆍ주요주주특정증권등소유상황보고서",
     "history": [
+      {
+        "date": "2026.12.31",
+        "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000024",
+        "tone": "neutral",
+        "success": true,
+        "statusLabel": "중립"
+      },
       {
         "date": "2026.12.30",
         "title": "임원ㆍ주요주주특정증권등소유상황보고서",
@@ -66,14 +74,6 @@
         "tone": "neutral",
         "success": true,
         "statusLabel": "중립"
-      },
-      {
-        "date": "2026.12.18",
-        "title": "주식등의대량보유상황보고서(일반)",
-        "link": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000460",
-        "tone": "neutral",
-        "success": true,
-        "statusLabel": "중립"
       }
     ],
     "tradeMemos": [
@@ -93,15 +93,15 @@
     "reasoning": [
       {
         "title": "변동성 상태",
-        "description": "최근 공시 8건을 기준으로 변동 범위를 ±4.0%로 해석하고 있어."
+        "description": "최근 공시 8건을 기준으로 변동 범위를 ±4.1%로 해석하고 있어."
       },
       {
         "title": "추세 강도",
-        "description": "1건의 우호 신호와 0건의 경계 신호를 함께 보고 있어."
+        "description": "0건의 우호 신호와 0건의 경계 신호를 함께 보고 있어."
       },
       {
         "title": "과거 유사 패턴 성공률",
-        "description": "현재 점수 기준 예상 적중률은 74% 수준으로 보고 있어."
+        "description": "현재 점수 기준 예상 적중률은 70% 수준으로 보고 있어."
       }
     ],
     "strategyGuide": [
@@ -139,11 +139,11 @@
       },
       {
         "label": "리스크 점수",
-        "value": "39",
+        "value": "42",
         "description": "100점 기준"
       }
     ],
-    "backtestReturn": "62.0%",
+    "backtestReturn": "58.0%",
     "backtestDescription": "최근 공시 신호를 단순 추적했을 때의 참고 수익률이야.",
     "backtestWarning": "공시 기반 참고치일 뿐 실제 수익률을 보장하지 않아."
   }
