@@ -1,7 +1,7 @@
 {
   "key": "view:stock:000660",
-  "updatedAt": "2026-12-31T20:19:34.991Z",
-  "expiresAt": "2026-12-31T20:39:34.991Z",
+  "updatedAt": "2027-01-01T01:29:07.540Z",
+  "expiresAt": "2027-01-01T01:49:07.540Z",
   "data": {
     "symbol": "SK하이닉스",
     "stockCode": "000660",
@@ -11,9 +11,9 @@
     "latestDisclosureDate": "2026.12.30",
     "latestDisclosureTitle": "유형자산취득결정              ",
     "disclosureCount": 8,
-    "revenueSummary": "매출액 97조 1,466억",
-    "operatingIncomeSummary": "영업이익 47조 2,063억",
-    "debtRatioSummary": "부채비율 46%",
+    "revenueSummary": "매출액 52조 5,762억",
+    "operatingIncomeSummary": "영업이익 37조 6,102억",
+    "debtRatioSummary": "부채비율 36%",
     "hasPriceData": true,
     "currentPriceLabel": "1,124,000원",
     "priceChangeLabel": "-58,000원",
@@ -112,17 +112,17 @@
     "financialMetrics": [
       {
         "label": "매출액",
-        "value": "97조 1,466억",
+        "value": "52조 5,762억",
         "description": "최근 재무 기준"
       },
       {
         "label": "영업이익",
-        "value": "47조 2,063억",
+        "value": "37조 6,102억",
         "description": "최근 재무 기준"
       },
       {
         "label": "부채비율",
-        "value": "46%",
+        "value": "36%",
         "description": "자본 대비 부채"
       }
     ],

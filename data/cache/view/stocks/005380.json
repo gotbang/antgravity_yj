@@ -1,7 +1,7 @@
 {
   "key": "view:stock:005380",
-  "updatedAt": "2026-12-31T20:19:35.047Z",
-  "expiresAt": "2026-12-31T20:39:35.047Z",
+  "updatedAt": "2027-01-01T01:29:08.780Z",
+  "expiresAt": "2027-01-01T01:49:08.780Z",
   "data": {
     "symbol": "현대차",
     "stockCode": "005380",
@@ -11,9 +11,9 @@
     "latestDisclosureDate": "2026.12.30",
     "latestDisclosureTitle": "임원ㆍ주요주주특정증권등소유상황보고서",
     "disclosureCount": 8,
-    "revenueSummary": "매출액 186조 2,544억",
-    "operatingIncomeSummary": "영업이익 11조 4,678억",
-    "debtRatioSummary": "부채비율 189%",
+    "revenueSummary": "매출액 45조 9,388억",
+    "operatingIncomeSummary": "영업이익 2조 5,146억",
+    "debtRatioSummary": "부채비율 190%",
     "hasPriceData": true,
     "currentPriceLabel": "317,500원",
     "priceChangeLabel": "+1,500원",
@@ -112,17 +112,17 @@
     "financialMetrics": [
       {
         "label": "매출액",
-        "value": "186조 2,544억",
+        "value": "45조 9,388억",
         "description": "최근 재무 기준"
       },
       {
         "label": "영업이익",
-        "value": "11조 4,678억",
+        "value": "2조 5,146억",
         "description": "최근 재무 기준"
       },
       {
         "label": "부채비율",
-        "value": "189%",
+        "value": "190%",
         "description": "자본 대비 부채"
       }
     ],

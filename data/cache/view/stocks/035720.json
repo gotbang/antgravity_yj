@@ -1,7 +1,7 @@
 {
   "key": "view:stock:035720",
-  "updatedAt": "2026-12-31T20:19:35.031Z",
-  "expiresAt": "2026-12-31T20:39:35.031Z",
+  "updatedAt": "2027-01-01T01:29:07.704Z",
+  "expiresAt": "2027-01-01T01:49:07.704Z",
   "data": {
     "symbol": "카카오",
     "stockCode": "035720",
@@ -11,9 +11,9 @@
     "latestDisclosureDate": "2026.12.23",
     "latestDisclosureTitle": "회사분할결정(종속회사의주요경영사항)              ",
     "disclosureCount": 8,
-    "revenueSummary": "매출액 8조 991억",
-    "operatingIncomeSummary": "영업이익 7,320억",
-    "debtRatioSummary": "부채비율 182%",
+    "revenueSummary": "매출액 1조 9,420억",
+    "operatingIncomeSummary": "영업이익 2,113억",
+    "debtRatioSummary": "부채비율 187%",
     "hasPriceData": true,
     "currentPriceLabel": "31,600원",
     "priceChangeLabel": "+1,200원",
@@ -112,17 +112,17 @@
     "financialMetrics": [
       {
         "label": "매출액",
-        "value": "8조 991억",
+        "value": "1조 9,420억",
         "description": "최근 재무 기준"
       },
       {
         "label": "영업이익",
-        "value": "7,320억",
+        "value": "2,113억",
         "description": "최근 재무 기준"
       },
       {
         "label": "부채비율",
-        "value": "182%",
+        "value": "187%",
         "description": "자본 대비 부채"
       }
     ],
